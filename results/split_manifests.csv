@@ -1,0 +1,16 @@
+dataset,run_id,seed,train,val,test,test_groups,groups_crossing_partitions,manifest_sha
+Montgomery,fold_01,42,94,16,28,28,0,d3e9d0f4bec1
+Montgomery,fold_02,123,94,16,28,28,0,07f6b8ee948c
+Montgomery,fold_03,2026,94,16,28,28,0,874984cf4337
+Montgomery,fold_04,3407,94,17,27,27,0,53201d460f8a
+Montgomery,fold_05,777,94,17,27,27,0,cdf701e2e217
+Shenzhen,repeat_01_seed_42,42,396,85,85,85,0,e30e8ceb2236
+Shenzhen,repeat_02_seed_123,123,396,85,85,85,0,04abfefbde83
+Shenzhen,repeat_03_seed_2026,2026,396,85,85,85,0,cdc3d87d1d51
+Shenzhen,repeat_04_seed_3407,3407,396,85,85,85,0,3d49fe22a747
+Shenzhen,repeat_05_seed_777,777,396,85,85,85,0,3c0c0500522d
+Darwin,repeat_01_seed_42,42,4193,917,915,480,0,3d3ea6320406
+Darwin,repeat_02_seed_123,123,4278,843,904,480,0,75b34bb92be0
+Darwin,repeat_03_seed_2026,2026,4171,935,919,480,0,3eadd7683eca
+Darwin,repeat_04_seed_3407,3407,4225,928,872,480,0,059502451de2
+Darwin,repeat_05_seed_777,777,4101,961,963,480,0,c1954b27905f

@@ -1,0 +1,43 @@
+dataset,condition,label,dice,dice_lo,dice_hi,dice_change_vs_clean,hd95
+Montgomery,Clean,Tri-Attention (proposed),0.9689,0.9592,0.9772,0.0,2.3233
+Montgomery,Gaussian blur,Tri-Attention (proposed),0.9365,0.9152,0.9562,-0.0324,4.4107
+Montgomery,Gaussian noise,Tri-Attention (proposed),0.9344,0.9111,0.9548,-0.0345,6.6639
+Montgomery,Low contrast,Tri-Attention (proposed),0.963,0.9519,0.9724,-0.006,2.931
+Montgomery,Motion blur,Tri-Attention (proposed),0.9317,0.917,0.945,-0.0372,4.41
+Montgomery,Over-exposure,Tri-Attention (proposed),0.9552,0.9444,0.9648,-0.0138,3.8897
+Montgomery,Under-exposure,Tri-Attention (proposed),0.9659,0.9551,0.9751,-0.003,2.6938
+Montgomery,Clean,U-Net,0.9682,0.9568,0.9777,0.0,2.5829
+Montgomery,Gaussian blur,U-Net,0.8093,0.7639,0.8511,-0.1589,10.2424
+Montgomery,Gaussian noise,U-Net,0.9369,0.9114,0.9582,-0.0313,6.196
+Montgomery,Low contrast,U-Net,0.3632,0.2758,0.4514,-0.605,18.9667
+Montgomery,Motion blur,U-Net,0.8326,0.782,0.8779,-0.1356,9.5757
+Montgomery,Over-exposure,U-Net,0.9368,0.9157,0.9544,-0.0314,5.208
+Montgomery,Under-exposure,U-Net,0.9186,0.8946,0.9406,-0.0495,6.6718
+Shenzhen,Clean,Tri-Attention (proposed),0.9553,0.9478,0.9614,0.0,3.5885
+Shenzhen,Gaussian blur,Tri-Attention (proposed),0.9464,0.9385,0.953,-0.0089,3.6318
+Shenzhen,Gaussian noise,Tri-Attention (proposed),0.9133,0.9021,0.9229,-0.0419,14.2678
+Shenzhen,Low contrast,Tri-Attention (proposed),0.9554,0.9483,0.9612,0.0001,3.2337
+Shenzhen,Motion blur,Tri-Attention (proposed),0.9296,0.9217,0.9364,-0.0257,4.2973
+Shenzhen,Over-exposure,Tri-Attention (proposed),0.8667,0.8475,0.8848,-0.0886,7.5777
+Shenzhen,Under-exposure,Tri-Attention (proposed),0.9546,0.9471,0.9607,-0.0007,3.3021
+Shenzhen,Clean,U-Net,0.9579,0.9517,0.963,0.0,3.0035
+Shenzhen,Gaussian blur,U-Net,0.8174,0.788,0.8452,-0.1405,8.8761
+Shenzhen,Gaussian noise,U-Net,0.7612,0.7328,0.7875,-0.1967,24.6068
+Shenzhen,Low contrast,U-Net,0.8475,0.8108,0.8808,-0.1104,8.5762
+Shenzhen,Motion blur,U-Net,0.8724,0.8535,0.8895,-0.0855,8.5095
+Shenzhen,Over-exposure,U-Net,0.7966,0.7662,0.8248,-0.1613,10.9663
+Shenzhen,Under-exposure,U-Net,0.698,0.6534,0.7404,-0.2599,22.8886
+Darwin,Clean,Tri-Attention (proposed),0.9576,0.956,0.9591,0.0,3.6254
+Darwin,Gaussian blur,Tri-Attention (proposed),0.9473,0.9454,0.9491,-0.0102,4.2139
+Darwin,Gaussian noise,Tri-Attention (proposed),0.9338,0.9313,0.9364,-0.0255,6.3211
+Darwin,Low contrast,Tri-Attention (proposed),0.9551,0.9534,0.9568,-0.0023,3.7217
+Darwin,Motion blur,Tri-Attention (proposed),0.9414,0.9395,0.9433,-0.0173,4.4166
+Darwin,Over-exposure,Tri-Attention (proposed),0.9258,0.9192,0.9315,-0.0309,5.5414
+Darwin,Under-exposure,Tri-Attention (proposed),0.9557,0.954,0.9574,-0.0017,3.6941
+Darwin,Clean,U-Net,0.9588,0.957,0.9605,0.0,3.7566
+Darwin,Gaussian blur,U-Net,0.9494,0.9475,0.9511,-0.0088,4.194
+Darwin,Gaussian noise,U-Net,0.7665,0.7465,0.7865,-0.2071,17.3806
+Darwin,Low contrast,U-Net,0.9563,0.9544,0.9582,-0.0023,3.9687
+Darwin,Motion blur,U-Net,0.9377,0.9354,0.9399,-0.0218,4.9378
+Darwin,Over-exposure,U-Net,0.9162,0.9082,0.9233,-0.0433,6.6761
+Darwin,Under-exposure,U-Net,0.954,0.9516,0.9562,-0.0045,4.103

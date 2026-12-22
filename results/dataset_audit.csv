@@ -1,0 +1,4 @@
+dataset,paired_ids,excluded,audited_samples,expected_audited_samples,patient_groups,groups_with_more_than_one_image,largest_group,samples_without_patient_key,pixel_identical_duplicate_groups,unmatched_images,unmatched_masks,audit_sha,seconds
+Montgomery,138,0,138,138,138,0,1,0,0,0,0,5fbb59fbb3eb,4.6
+Shenzhen,566,0,566,566,566,0,1,0,0,0,0,88bfad22e5da,18.3
+Darwin,6106,81,6025,6023,3198,1385,31,459,31,0,0,69d06ddd6255,189.5

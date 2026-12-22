@@ -1,0 +1,19 @@
+img_size,device,label,batch_size,per_image_mean_ms,throughput_img_per_s,gpu_peak_mem_MB
+128,GPU,U-Net,16,2.08,480.54,1325.1
+128,GPU,Attention U-Net,16,2.31,433.57,347.52
+128,GPU,Dual-Attention U-Net,16,2.52,396.81,347.26
+128,GPU,ResNet50 Dual-Attention,16,5.07,197.35,2733.85
+128,GPU,Tri-Attention (proposed),16,5.48,182.39,669.21
+128,GPU,U-Net++,16,5.67,176.28,788.9
+128,GPU,DeepLabV3+,16,4.32,231.36,979.73
+128,GPU,Transformer U-Net,16,3.81,262.78,377.81
+128,GPU,ResNet50 U-Net (base),16,4.03,248.04,493.95
+256,GPU,U-Net,16,8.05,124.27,1708.51
+256,GPU,Attention U-Net,16,8.91,112.21,1290.89
+256,GPU,Dual-Attention U-Net,16,9.51,105.2,1291.08
+256,GPU,ResNet50 Dual-Attention,16,14.31,69.89,2946.48
+256,GPU,Tri-Attention (proposed),16,15.34,65.17,1324.01
+256,GPU,U-Net++,16,20.62,48.5,3087.13
+256,GPU,DeepLabV3+,16,11.43,87.46,3397.27
+256,GPU,Transformer U-Net,16,11.78,84.87,1203.58
+256,GPU,ResNet50 U-Net (base),16,12.12,82.49,1224.33
