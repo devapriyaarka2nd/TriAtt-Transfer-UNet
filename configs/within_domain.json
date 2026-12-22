@@ -1,0 +1,60 @@
+{
+  "config": {
+    "img_size": 128,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "epochs": 120,
+    "early_stop_patience": 20,
+    "lr_patience": 8,
+    "min_steps_per_epoch": 50,
+    "precision": "float32",
+    "encoder_weights": "imagenet",
+    "val_frac": 0.15,
+    "test_frac": 0.15,
+    "n_folds": 5,
+    "cv_repeats": 1,
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      777
+    ],
+    "threshold_grid": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "nsd_tolerance_px_at_128": 2.0,
+    "save_weights": "first_run",
+    "save_predictions": true,
+    "max_session_hours": 10.5,
+    "checkpoint_minutes": 30.0,
+    "fit_verbose": 2,
+    "bootstrap_resamples": 5000
+  },
+  "environment": {
+    "cxrseg_version": "1.1.0",
+    "platform_name": "kaggle",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_logical_cores": 4,
+    "ram_total_gb": 31.3,
+    "gpu_used": [
+      "Tesla T4"
+    ],
+    "nvidia_smi": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+    "cuda": "12.5.1",
+    "cudnn": "9",
+    "precision_policy": "float32"
+  }
+}
