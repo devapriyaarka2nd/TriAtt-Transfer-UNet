@@ -1,0 +1,12 @@
+# Recorded framework versions. Other dependencies were not version-locked.
+tensorflow==2.21.0
+keras==3.13.2
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+matplotlib
+jupyterlab
+ipykernel
+kagglehub
